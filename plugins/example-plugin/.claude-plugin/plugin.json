@@ -1,0 +1,9 @@
+{
+  "name": "example-plugin",
+  "version": "0.1.0",
+  "description": "Ukázkový plugin se dvěma skilly. Vzor — uprav nebo smaž.",
+  "author": {
+    "name": "Tvoje Jméno",
+    "email": "tvuj@email.cz"
+  }
+}

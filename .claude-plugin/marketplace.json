@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skills-template",
+  "description": "Šablona pro tvůj vlastní Claude Code marketplace. Přejmenuj, uprav a pushni na GitHub.",
+  "owner": {
+    "name": "Tvoje Jméno",
+    "email": "tvuj@email.cz"
+  },
+  "plugins": [
+    {
+      "name": "example-plugin",
+      "description": "Ukázkový plugin se dvěma skilly (hello-world, summarize-text). Slouží jako vzor — uprav nebo smaž.",
+      "version": "0.1.0",
+      "author": { "name": "Tvoje Jméno" },
+      "source": "./plugins/example-plugin",
+      "category": "productivity"
+    }
+  ]
+}
